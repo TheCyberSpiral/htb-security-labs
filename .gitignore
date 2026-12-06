@@ -1,0 +1,8 @@
+*.ovpn
+*.pcap
+*.pcapng
+*.key
+.env
+private/
+flags/
+raw-scans/
